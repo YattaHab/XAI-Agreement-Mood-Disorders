@@ -158,24 +158,6 @@ Each script can also be run on its own (`python 01_main_agreement.py`, ...). Scr
 
 ---
 
-## Citation
-
-If you use this code, please cite the paper:
-
-```bibtex
-@article{ayma_explanation_agreement,
-  title   = {How Much Explanation Agreement Is Signal? A Null-Baseline and Expert-Rule Evaluation
-             of SHAP and Permutation in Diagnosing Bipolar and Depressive Disorders across Multiple Models},
-  author  = {Ayma, Habiba and Moustafa, Toka and Hani, Leqaa and El-Metwally, Sarah},
-  journal = {(to be added)},
-  year    = {(to be added)}
-}
-```
-
-Please also cite the dataset:
-
-> Karbalaeipour et al. (2023). Mental disorder symptom dataset. Harvard Dataverse. https://doi.org/10.7910/DVN/0FNET5
-
 ## License
 
 The dataset is released under CC0 by its authors. Add a `LICENSE` file to state the license of the code (for example MIT).
