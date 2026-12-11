@@ -143,17 +143,6 @@ python run_all.py
 
 This command runs the five experiment scripts and then builds the tables and figures. It takes about **1–1.5 hours** on a 4-core laptop.
 
-| Script | Approx. time | Main outputs in `results/` |
-|--------|:------------:|----------------------------|
-| `01_main_agreement.py` | 5–8 min | `performance_summary.csv`, `confusion_LR.csv`, `confusion_RF.csv`, `harvard_agreement_results.csv`, `average_feature_ranks.csv` |
-| `02_null_excess.py` | 20–30 min | `null_per_permutation.csv`, `excess_with_range.csv` |
-| `03_performance_vs_consistency.py` | 10–16 min | `within_data_correlations.csv`, `performance_vs_consistency.csv` |
-| `04_per_class_agreement.py` | 25–30 min | `per_class_agreement.csv`, `per_class_confusion_vs_agreement.csv` |
-| `05_rules_vs_explanations.py` | < 1 min | `rules_summary.csv`, `rules_direction_pairs.csv` |
-| `make_paper_outputs.py` | < 1 min | `paper_outputs/tables/*.tex, *.csv`, `paper_outputs/figures/*.pdf, *.png` |
-
-Each script can also be run on its own (`python 01_main_agreement.py`, ...). Script `02` reads the output of `01`, so `01` must run first. `make_paper_outputs.py` can be re-run alone, in seconds, to rebuild the tables and figures from `results/`.
-
 **Note on reproducibility.** With the pinned versions, the numbers match the paper. The random forest trains on all CPU cores (`n_jobs=-1`), so a few per-class permutation-importance values can change in the third decimal between runs. This can move a rounded value by 0.01. No conclusion depends on it.
 
 ---
