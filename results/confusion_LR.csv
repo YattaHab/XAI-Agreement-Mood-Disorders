@@ -1,0 +1,5 @@
+,pred Normal,pred Bipolar Type-1,pred Bipolar Type-2,pred Depression
+true Normal,257,16,0,27
+true Bipolar Type-1,15,250,13,2
+true Bipolar Type-2,0,16,288,6
+true Depression,27,19,0,264

@@ -1,0 +1,38 @@
+Class,Symptom,Rule direction,Raw prevalence difference,LR match (% of folds),RF match (% of folds)
+Normal,Mood Swing,absent,-0.59,100,100
+Normal,Suicidal thoughts,absent,-0.54,100,100
+Normal,Anorexia,absent,-0.2,88,100
+Normal,Authority Respect,present,0.37,100,100
+Normal,Try-Explanation,present,-0.01,96,78
+Normal,Aggressive Response,absent,-0.16,100,100
+Normal,Ignore & Move-On,present,0.16,100,100
+Normal,Nervous Break-down,absent,-0.42,100,100
+Normal,Admit Mistakes,present,0.19,18,90
+Normal,Overthinking,absent,-0.28,100,100
+Bipolar Type-1,Mood Swing,present,0.55,100,100
+Bipolar Type-1,Suicidal thoughts,present,-0.11,42,40
+Bipolar Type-1,Anorexia,present,0.2,38,100
+Bipolar Type-1,Authority Respect,absent,-0.23,100,100
+Bipolar Type-1,Try-Explanation,present,0.08,50,48
+Bipolar Type-1,Aggressive Response,present,0.49,100,100
+Bipolar Type-1,Ignore & Move-On,absent,-0.31,100,100
+Bipolar Type-1,Nervous Break-down,present,0.07,98,94
+Bipolar Type-1,Admit Mistakes,absent,-0.22,100,100
+Bipolar Type-1,Overthinking,absent,-0.01,58,18
+Bipolar Type-2,Mood Swing,present,0.71,100,100
+Bipolar Type-2,Suicidal thoughts,present,0.36,100,100
+Bipolar Type-2,Anorexia,present,0.09,58,80
+Bipolar Type-2,Authority Respect,absent,0.12,0,0
+Bipolar Type-2,Try-Explanation,present,0.01,68,72
+Bipolar Type-2,Aggressive Response,present,-0.04,66,20
+Bipolar Type-2,Ignore & Move-On,present,0.05,44,90
+Bipolar Type-2,Nervous Break-down,present,0.26,100,100
+Bipolar Type-2,Admit Mistakes,absent,-0.01,0,0
+Bipolar Type-2,Overthinking,present,0.01,62,32
+Depression,Mood Swing,absent,-0.64,100,100
+Depression,Suicidal thoughts,present,0.27,100,100
+Depression,Anorexia,present,-0.08,98,36
+Depression,Aggressive Response,absent,-0.26,88,100
+Depression,Ignore & Move-On,present,0.09,64,66
+Depression,Nervous Break-down,present,0.09,36,96
+Depression,Overthinking,present,0.27,100,100

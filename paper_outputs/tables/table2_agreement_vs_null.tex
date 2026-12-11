@@ -1,0 +1,28 @@
+\begin{table}[t]
+\centering
+\scriptsize
+\caption{Agreement between feature-importance explanations with the real labels and with shuffled labels (null).}
+\label{tab:agreement}
+\begin{tabular}{llcccccc}
+\toprule
+ & & \multicolumn{3}{c}{Spearman $\rho$ (full ranking)} & \multicolumn{3}{c}{Top-5 Jaccard} \\
+\cmidrule(lr){3-5}\cmidrule(lr){6-8}
+Type & Comparison & Real [2.5--97.5\%] & Null mean [min, max] & Excess & Real & Null mean [min, max] & Excess \\
+\midrule
+Across models & SHAP: LR vs RF & 0.85 [0.75, 0.91] & 0.65 [0.51, 0.78] & +0.20$^{\dagger}$ & 0.68 & 0.48 [0.34, 0.67] & +0.20$^{\dagger}$ \\
+ & PI: LR vs RF & 0.54 [0.28, 0.81] & 0.17 [-0.04, 0.27] & +0.37$^{\dagger}$ & 0.57 & 0.25 [0.18, 0.36] & +0.32$^{\dagger}$ \\
+\midrule
+Across methods & LR: SHAP vs PI & 0.61 [0.23, 0.84] & -0.01 [-0.16, 0.16] & +0.62$^{\dagger}$ & 0.58 & 0.22 [0.10, 0.32] & +0.36$^{\dagger}$ \\
+ & RF: SHAP vs PI & 0.61 [0.27, 0.86] & 0.01 [-0.15, 0.19] & +0.60$^{\dagger}$ & 0.64 & 0.23 [0.16, 0.44] & +0.41$^{\dagger}$ \\
+\midrule
+Stability & LR-SHAP & 0.85 [0.72, 0.95] & 0.44 [0.18, 0.66] & +0.41$^{\dagger}$ & 0.73 & 0.40 [0.25, 0.57] & +0.33$^{\dagger}$ \\
+ & RF-SHAP & 0.92 [0.83, 0.98] & 0.55 [0.41, 0.70] & +0.37$^{\dagger}$ & 0.83 & 0.44 [0.35, 0.61] & +0.39$^{\dagger}$ \\
+ & LR-PI & 0.52 [0.17, 0.82] & 0.04 [-0.03, 0.16] & +0.47$^{\dagger}$ & 0.51 & 0.21 [0.17, 0.28] & +0.30$^{\dagger}$ \\
+ & RF-PI & 0.54 [0.10, 0.84] & 0.06 [-0.01, 0.20] & +0.48$^{\dagger}$ & 0.52 & 0.22 [0.18, 0.28] & +0.30$^{\dagger}$ \\
+\midrule
+Random rankings & chance (17 features) & 0.00 & -- & -- & 0.19 & -- & -- \\
+\bottomrule
+\end{tabular}
+\par\smallskip
+\begin{minipage}{0.95\linewidth}\footnotesize PI = permutation importance. Real values: mean over 50 folds (stability: 400 sampled fold pairs); brackets give the 2.5th--97.5th percentile over folds, which share patients and are not confidence intervals. Null: 20 label permutations of 10 folds each; brackets give the range of the 20 permutation means. Excess = real $-$ null mean. $^{\dagger}$ real value exceeds all 20 null values (permutation $p \le 0.048$).\end{minipage}
+\end{table}

@@ -1,0 +1,10 @@
+data,comparison,spearman,spearman_lo,spearman_hi,jaccard_top5,jaccard_top5_lo,jaccard_top5_hi,jaccard_top10,jaccard_top10_lo,jaccard_top10_hi
+REAL labels,"Models differ, same method: SHAP  LR vs RF",0.85,0.75,0.91,0.68,0.43,1.0,0.74,0.54,1.0
+REAL labels,"Models differ, same method: Perm  LR vs RF",0.54,0.28,0.81,0.57,0.25,1.0,0.55,0.43,0.78
+REAL labels,"Methods differ, same model: LR  SHAP vs Perm",0.61,0.23,0.84,0.58,0.25,1.0,0.58,0.33,0.82
+REAL labels,"Methods differ, same model: RF  SHAP vs Perm",0.61,0.27,0.86,0.64,0.29,1.0,0.56,0.33,0.82
+REAL labels,Stability across rounds: LR SHAP,0.85,0.72,0.95,0.73,0.43,1.0,0.7,0.54,0.82
+REAL labels,Stability across rounds: RF SHAP,0.92,0.83,0.98,0.83,0.67,1.0,0.8,0.54,1.0
+REAL labels,Stability across rounds: LR Perm,0.52,0.17,0.82,0.51,0.25,1.0,0.56,0.33,0.82
+REAL labels,Stability across rounds: RF Perm,0.54,0.1,0.84,0.52,0.25,1.0,0.52,0.33,0.67
+random rankings,pure chance (17 features),0.0,,,0.19,,,0.42,,

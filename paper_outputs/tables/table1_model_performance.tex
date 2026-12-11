@@ -1,0 +1,17 @@
+\begin{table}[t]
+\centering
+\small
+\caption{Classification performance on the four-class diagnosis task (mean $\pm$ SD over 50 test folds: stratified 5-fold cross-validation repeated 10 times).}
+\label{tab:performance}
+\begin{tabular}{lcccc}
+\toprule
+Model & Accuracy & Balanced accuracy & Macro F1 & AUC (OvR) \\
+\midrule
+Logistic regression & 0.882 $\pm$ 0.056 & 0.883 $\pm$ 0.057 & 0.881 $\pm$ 0.057 & 0.977 $\pm$ 0.017 \\
+Random forest & 0.877 $\pm$ 0.048 & 0.876 $\pm$ 0.050 & 0.875 $\pm$ 0.049 & 0.986 $\pm$ 0.011 \\
+Chance level & 0.250 & 0.250 & -- & 0.500 \\
+\bottomrule
+\end{tabular}
+\par\smallskip
+\begin{minipage}{0.95\linewidth}\footnotesize AUC is one-vs-rest; F1 is macro-averaged. Chance level assumes four balanced classes (30/28/31/31 patients). SDs are over folds, which share training patients, so they understate the uncertainty of the mean.\end{minipage}
+\end{table}

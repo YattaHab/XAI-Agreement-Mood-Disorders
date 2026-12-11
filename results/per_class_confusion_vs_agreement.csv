@@ -1,0 +1,5 @@
+class,LR_recall,RF_recall,confusion_rate,most_confused_with,mean_excess_agreement_spearman
+Normal,0.857,0.883,0.13,Depression,0.296
+Bipolar Type-1,0.893,0.829,0.139,Normal,0.446
+Bipolar Type-2,0.929,0.935,0.068,Bipolar Type-1,0.49
+Depression,0.852,0.855,0.147,Normal,0.325

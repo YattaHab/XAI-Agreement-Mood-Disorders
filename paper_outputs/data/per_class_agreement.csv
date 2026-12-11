@@ -1,0 +1,49 @@
+class,metric,real,null_mean,null_min,null_max,excess,real_above_all_nulls
+Normal,SHAP: LR vs RF | spearman,0.631,0.59,0.476,0.719,0.041,False
+Normal,SHAP: LR vs RF | top5,0.527,0.503,0.369,0.677,0.024,False
+Normal,Perm: LR vs RF | spearman,0.581,0.397,0.277,0.492,0.184,True
+Normal,Perm: LR vs RF | top5,0.469,0.344,0.225,0.506,0.125,False
+Normal,LR: SHAP vs Perm | spearman,0.445,-0.009,-0.254,0.294,0.454,True
+Normal,LR: SHAP vs Perm | top5,0.479,0.259,0.114,0.444,0.219,True
+Normal,RF: SHAP vs Perm | spearman,0.519,0.013,-0.31,0.218,0.506,True
+Normal,RF: SHAP vs Perm | top5,0.555,0.236,0.094,0.363,0.319,True
+Normal,stability LR-SHAP | spearman,0.73,0.377,0.131,0.608,0.353,True
+Normal,stability RF-SHAP | spearman,0.848,0.47,0.255,0.654,0.379,True
+Normal,stability LR-Perm | spearman,0.474,0.116,0.006,0.327,0.358,True
+Normal,stability RF-Perm | spearman,0.509,0.142,0.041,0.354,0.368,True
+Bipolar Type-1,SHAP: LR vs RF | spearman,0.852,0.603,0.425,0.694,0.249,True
+Bipolar Type-1,SHAP: LR vs RF | top5,0.748,0.499,0.357,0.579,0.249,True
+Bipolar Type-1,Perm: LR vs RF | spearman,0.64,0.368,0.181,0.565,0.272,True
+Bipolar Type-1,Perm: LR vs RF | top5,0.571,0.34,0.198,0.464,0.231,True
+Bipolar Type-1,LR: SHAP vs Perm | spearman,0.58,-0.028,-0.312,0.287,0.609,True
+Bipolar Type-1,LR: SHAP vs Perm | top5,0.604,0.261,0.128,0.405,0.342,True
+Bipolar Type-1,RF: SHAP vs Perm | spearman,0.643,-0.013,-0.225,0.216,0.657,True
+Bipolar Type-1,RF: SHAP vs Perm | top5,0.607,0.228,0.131,0.391,0.378,True
+Bipolar Type-1,stability LR-SHAP | spearman,0.869,0.398,0.186,0.663,0.472,True
+Bipolar Type-1,stability RF-SHAP | spearman,0.89,0.496,0.219,0.69,0.393,True
+Bipolar Type-1,stability LR-Perm | spearman,0.534,0.116,-0.057,0.277,0.418,True
+Bipolar Type-1,stability RF-Perm | spearman,0.611,0.139,0.004,0.327,0.472,True
+Bipolar Type-2,SHAP: LR vs RF | spearman,0.854,0.593,0.475,0.756,0.26,True
+Bipolar Type-2,SHAP: LR vs RF | top5,0.74,0.488,0.317,0.638,0.252,True
+Bipolar Type-2,Perm: LR vs RF | spearman,0.665,0.372,0.285,0.512,0.292,True
+Bipolar Type-2,Perm: LR vs RF | top5,0.607,0.324,0.226,0.46,0.282,True
+Bipolar Type-2,LR: SHAP vs Perm | spearman,0.656,-0.051,-0.259,0.131,0.707,True
+Bipolar Type-2,LR: SHAP vs Perm | top5,0.577,0.243,0.142,0.355,0.333,True
+Bipolar Type-2,RF: SHAP vs Perm | spearman,0.658,-0.041,-0.25,0.254,0.699,True
+Bipolar Type-2,RF: SHAP vs Perm | top5,0.629,0.226,0.092,0.371,0.403,True
+Bipolar Type-2,stability LR-SHAP | spearman,0.881,0.37,0.189,0.586,0.511,True
+Bipolar Type-2,stability RF-SHAP | spearman,0.883,0.482,0.283,0.671,0.401,True
+Bipolar Type-2,stability LR-Perm | spearman,0.627,0.1,-0.04,0.2,0.527,True
+Bipolar Type-2,stability RF-Perm | spearman,0.733,0.111,0.002,0.416,0.622,True
+Depression,SHAP: LR vs RF | spearman,0.708,0.594,0.458,0.732,0.114,False
+Depression,SHAP: LR vs RF | top5,0.57,0.499,0.312,0.626,0.071,False
+Depression,Perm: LR vs RF | spearman,0.572,0.399,0.189,0.51,0.173,True
+Depression,Perm: LR vs RF | top5,0.476,0.353,0.202,0.458,0.123,True
+Depression,LR: SHAP vs Perm | spearman,0.459,-0.001,-0.189,0.277,0.46,True
+Depression,LR: SHAP vs Perm | top5,0.529,0.269,0.205,0.367,0.26,True
+Depression,RF: SHAP vs Perm | spearman,0.578,0.024,-0.212,0.254,0.554,True
+Depression,RF: SHAP vs Perm | top5,0.519,0.237,0.142,0.335,0.282,True
+Depression,stability LR-SHAP | spearman,0.752,0.383,0.156,0.602,0.369,True
+Depression,stability RF-SHAP | spearman,0.92,0.515,0.384,0.628,0.405,True
+Depression,stability LR-Perm | spearman,0.467,0.134,-0.03,0.325,0.333,True
+Depression,stability RF-Perm | spearman,0.536,0.136,-0.032,0.279,0.4,True

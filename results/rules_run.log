@@ -1,0 +1,28 @@
+37 (class, symptom) pairs have an explicit expert rule direction (3 pairs have no rule)
+
+(a) Do the expert rules match the RAW DATA direction? (full data, descriptive)
+    match: 22 of 22 pairs with a clear difference (>=0.15 in prevalence); 15 pairs have no clear difference in the data
+
+(b) SHAP direction agreement with the expert rules (share of pairs, per CV round; 0.5 = coin flip)
+    LR  real labels: 0.78  (range over rounds 0.68-0.84)   |  shuffled-labels control: 0.49  (range over rounds 0.37-0.58)
+    RF  real labels: 0.80  (range over rounds 0.74-0.89)   |  shuffled-labels control: 0.52  (range over rounds 0.40-0.66)
+
+(c) LR vs RF agree on direction (same pairs)
+    real labels: 0.84  (range over rounds 0.71-0.95)   |  shuffled: 0.86  (range over rounds 0.76-0.93)
+
+(d) Pairs where a model mostly CONTRADICTS the rule (12 of 37); raw_data_diff<0 means the symptom is LESS common in that class:
+         class             symptom  expert_sign  raw_data_diff  LR_matches_rule_%  RF_matches_rule_%
+        Normal      Admit Mistakes            1           0.19                 18                 90
+Bipolar Type-1   Suicidal thoughts            1          -0.11                 42                 40
+Bipolar Type-1             Anorxia            1           0.20                 38                100
+Bipolar Type-1     Try-Explanation            1           0.08                 50                 48
+Bipolar Type-1        Overthinking           -1          -0.01                 58                 18
+Bipolar Type-2   Authority Respect           -1           0.12                  0                  0
+Bipolar Type-2 Aggressive Response            1          -0.04                 66                 20
+Bipolar Type-2    Ignore & Move-On            1           0.05                 44                 90
+Bipolar Type-2      Admit Mistakes           -1          -0.01                  0                  0
+Bipolar Type-2        Overthinking            1           0.01                 62                 32
+    Depression             Anorxia            1          -0.08                 98                 36
+    Depression  Nervous Break-down            1           0.09                 36                 96
+
+Pairs where both models match the rule in >=90% of rounds: 19 of 37

@@ -1,0 +1,10 @@
+# Exact versions used to produce the published numbers (Python 3.12 / 3.13).
+# Other versions usually work, but SHAP and scikit-learn updates can change the
+# last decimal of some results.
+numpy==2.5.3
+pandas==3.0.5
+scipy==1.18.1
+scikit-learn==1.9.1
+shap==0.54.1
+matplotlib==3.11.2
+tabulate==0.10.0      # only for make_paper_outputs.py (Markdown preview of the tables)

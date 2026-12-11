@@ -1,0 +1,17 @@
+\begin{table}[t]
+\centering
+\small
+\caption{Agreement of SHAP effect directions with the symptom directions of the expert rule system (Zolfagharnasab et al., 2025), over 37 (class, symptom) pairs.}
+\label{tab:rules}
+\begin{tabular}{lcc}
+\toprule
+Measure & Real labels (range) & Shuffled labels (range) \\
+\midrule
+SHAP direction matches expert rule, LR & 0.78 (0.68--0.84) & 0.49 (0.37--0.58) \\
+SHAP direction matches expert rule, RF & 0.80 (0.74--0.89) & 0.52 (0.40--0.66) \\
+LR and RF SHAP directions agree & 0.84 (0.71--0.95) & 0.86 (0.76--0.93) \\
+\bottomrule
+\end{tabular}
+\par\smallskip
+\begin{minipage}{0.95\linewidth}\footnotesize Share of the 37 pairs with an explicit rule direction, per cross-validation fold (mean and range over folds); 0.50 = coin flip. The rules match the raw-data direction in 22 of 22 pairs with a clear prevalence difference ($\ge 0.15$). Both models match the rule in $\ge 90\%$ of folds for 19 of 37 pairs; at least one model contradicts it in most folds for 12 pairs. Per-pair values: Table~\ref{tab:rules-pairs} and Figure~\ref{fig:rules}.\end{minipage}
+\end{table}

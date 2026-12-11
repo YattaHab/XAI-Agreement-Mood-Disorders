@@ -1,0 +1,31 @@
+permutation 1/20 done (61s)
+permutation 2/20 done (121s)
+permutation 3/20 done (177s)
+permutation 4/20 done (231s)
+permutation 5/20 done (287s)
+permutation 6/20 done (355s)
+permutation 7/20 done (456s)
+permutation 8/20 done (554s)
+permutation 9/20 done (622s)
+permutation 10/20 done (703s)
+permutation 11/20 done (790s)
+permutation 12/20 done (873s)
+permutation 13/20 done (963s)
+permutation 14/20 done (1056s)
+permutation 15/20 done (1143s)
+permutation 16/20 done (1229s)
+permutation 17/20 done (1321s)
+permutation 18/20 done (1425s)
+permutation 19/20 done (1532s)
+permutation 20/20 done (1641s)
+
+=== EXCESS AGREEMENT over 20 shuffled-label permutations (Spearman) ===
+                                  comparison  spearman_real  spearman_null_mean  spearman_null_min  spearman_null_max  spearman_excess  spearman_real_above_all_nulls  spearman_p_perm
+  Models differ, same method: SHAP  LR vs RF          0.846               0.649              0.506              0.783            0.197                           True            0.048
+  Models differ, same method: Perm  LR vs RF          0.541               0.172             -0.042              0.271            0.369                           True            0.048
+Methods differ, same model: LR  SHAP vs Perm          0.605              -0.010             -0.158              0.164            0.615                           True            0.048
+Methods differ, same model: RF  SHAP vs Perm          0.613               0.008             -0.146              0.192            0.605                           True            0.048
+            Stability across rounds: LR SHAP          0.853               0.445              0.180              0.660            0.408                           True            0.048
+            Stability across rounds: RF SHAP          0.924               0.552              0.410              0.696            0.372                           True            0.048
+            Stability across rounds: LR Perm          0.519               0.044             -0.033              0.161            0.475                           True            0.048
+            Stability across rounds: RF Perm          0.541               0.060             -0.014              0.199            0.481                           True            0.048

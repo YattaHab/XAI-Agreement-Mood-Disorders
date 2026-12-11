@@ -1,0 +1,45 @@
+120 patients, 17 features | Normal: 30, Bipolar Type-1: 28, Bipolar Type-2: 31, Depression: 31
+
+=== MODEL PERFORMANCE (50 rounds; chance: accuracy 0.25, balanced acc 0.25, AUC 0.50) ===
+LR_acc       0.882
+LR_balacc    0.883
+LR_f1        0.881
+LR_auc       0.977
+RF_acc       0.877
+RF_balacc    0.876
+RF_f1        0.875
+RF_auc       0.986
+
+Confusion matrix, LR (all test rounds pooled; rows = true class):
+                     pred Normal  pred Bipolar Type-1  pred Bipolar Type-2  pred Depression
+true Normal                  257                   16                    0               27
+true Bipolar Type-1           15                  250                   13                2
+true Bipolar Type-2            0                   16                  288                6
+true Depression               27                   19                    0              264
+
+Confusion matrix, RF (all test rounds pooled; rows = true class):
+                     pred Normal  pred Bipolar Type-1  pred Bipolar Type-2  pred Depression
+true Normal                  265                    6                    7               22
+true Bipolar Type-1           30                  232                   18                0
+true Bipolar Type-2            0                   20                  290                0
+true Depression               40                    5                    0              265
+
+=== AGREEMENT / STABILITY with the real labels (1 = identical, 0 = unrelated; null baseline: run 02_null_excess.py) ===
+                                  comparison  spearman  jaccard_top5  jaccard_top10
+  Models differ, same method: SHAP  LR vs RF      0.85          0.68           0.74
+  Models differ, same method: Perm  LR vs RF      0.54          0.57           0.55
+Methods differ, same model: LR  SHAP vs Perm      0.61          0.58           0.58
+Methods differ, same model: RF  SHAP vs Perm      0.61          0.64           0.56
+            Stability across rounds: LR SHAP      0.85          0.73           0.70
+            Stability across rounds: RF SHAP      0.92          0.83           0.80
+            Stability across rounds: LR Perm      0.52          0.51           0.56
+            Stability across rounds: RF Perm      0.54          0.52           0.52
+                   pure chance (17 features)      0.00          0.19           0.42
+
+=== TOP 6 FEATURES per explanation (average rank over rounds, lower = more important) ===
+LR-SHAP -> Mood Swing, Sadness, Optimisim, Euphoric, Suicidal thoughts, Sexual Activity
+RF-SHAP -> Mood Swing, Optimisim, Sadness, Sexual Activity, Suicidal thoughts, Euphoric
+LR-Perm -> Mood Swing, Sadness, Optimisim, Euphoric, Sexual Activity, Suicidal thoughts
+RF-Perm -> Mood Swing, Sexual Activity, Optimisim, Sadness, Euphoric, Suicidal thoughts
+
+Saved results to C:\research paper\code_final\results

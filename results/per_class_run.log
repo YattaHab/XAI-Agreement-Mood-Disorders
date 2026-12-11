@@ -1,0 +1,45 @@
+real run done (537s)
+null permutation 1/20 (600s)
+null permutation 2/20 (666s)
+null permutation 3/20 (729s)
+null permutation 4/20 (794s)
+null permutation 5/20 (856s)
+null permutation 6/20 (917s)
+null permutation 7/20 (977s)
+null permutation 8/20 (1045s)
+null permutation 9/20 (1107s)
+null permutation 10/20 (1168s)
+null permutation 11/20 (1230s)
+null permutation 12/20 (1291s)
+null permutation 13/20 (1351s)
+null permutation 14/20 (1411s)
+null permutation 15/20 (1476s)
+null permutation 16/20 (1548s)
+null permutation 17/20 (1628s)
+null permutation 18/20 (1708s)
+null permutation 19/20 (1790s)
+null permutation 20/20 (1863s)
+
+=== CONFUSION (pooled over all test rounds, LR+RF) vs EXCESS AGREEMENT per class ===
+         class  LR_recall  RF_recall  confusion_rate most_confused_with  mean_excess_agreement_spearman
+        Normal       0.86       0.88            0.13         Depression                            0.30
+Bipolar Type-1       0.89       0.83            0.14             Normal                            0.45
+Bipolar Type-2       0.93       0.94            0.07     Bipolar Type-1                            0.49
+    Depression       0.85       0.85            0.15             Normal                            0.33
+
+Rank correlation across the 4 classes (confusion rate vs mean excess agreement): -0.40   (only 4 points: descriptive, not a test)
+
+=== SPEARMAN AGREEMENT per class: real | null mean | excess ===
+                                       real                                       null_mean                                          excess                                 
+class                        Bipolar Type-1 Bipolar Type-2 Depression Normal Bipolar Type-1 Bipolar Type-2 Depression Normal Bipolar Type-1 Bipolar Type-2 Depression Normal
+metric                                                                                                                                                                      
+LR: SHAP vs Perm | spearman            0.58           0.66       0.46   0.45          -0.03          -0.05      -0.00  -0.01           0.61           0.71       0.46   0.45
+Perm: LR vs RF | spearman              0.64           0.66       0.57   0.58           0.37           0.37       0.40   0.40           0.27           0.29       0.17   0.18
+RF: SHAP vs Perm | spearman            0.64           0.66       0.58   0.52          -0.01          -0.04       0.02   0.01           0.66           0.70       0.55   0.51
+SHAP: LR vs RF | spearman              0.85           0.85       0.71   0.63           0.60           0.59       0.59   0.59           0.25           0.26       0.11   0.04
+stability LR-Perm | spearman           0.53           0.63       0.47   0.47           0.12           0.10       0.13   0.12           0.42           0.53       0.33   0.36
+stability LR-SHAP | spearman           0.87           0.88       0.75   0.73           0.40           0.37       0.38   0.38           0.47           0.51       0.37   0.35
+stability RF-Perm | spearman           0.61           0.73       0.54   0.51           0.14           0.11       0.14   0.14           0.47           0.62       0.40   0.37
+stability RF-SHAP | spearman           0.89           0.88       0.92   0.85           0.50           0.48       0.51   0.47           0.39           0.40       0.40   0.38
+
+Saved to C:\research paper\code_final\results  (1863s)

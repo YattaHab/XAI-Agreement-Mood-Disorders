@@ -1,0 +1,20 @@
+1) WITHIN REAL DATA (50 CV rounds): Spearman correlation between round performance and round consistency
+   (balanced accuracy of the rounds only varies between 0.79 and 0.98)
+   LRvsRF_SHAP          vs mean_balacc : r = -0.07
+   LRvsRF_Perm          vs mean_balacc : r = -0.01
+   SHAPvsPerm_LR        vs LR_balacc   : r = +0.32
+   SHAPvsPerm_RF        vs RF_balacc   : r = +0.32
+   stability_LR_SHAP    vs LR_balacc   : r = +0.38
+   stability_RF_SHAP    vs RF_balacc   : r = +0.11
+   stability_LR_Perm    vs LR_balacc   : r = +0.41
+   stability_RF_Perm    vs RF_balacc   : r = +0.10
+
+2) SIGNAL WEAKENED ON PURPOSE (Spearman between rankings, mean over rounds; label_noise 1.0 = fully shuffled)
+ label_noise  labels_changed  balanced_acc  LRvsRF_SHAP  LRvsRF_Perm  SHAPvsPerm  stability_SHAP  stability_Perm
+         0.0            0.00          0.88         0.85         0.54        0.61            0.89            0.54
+         0.2            0.12          0.71         0.72         0.39        0.45            0.75            0.46
+         0.4            0.31          0.55         0.62         0.35        0.41            0.68            0.36
+         0.6            0.46          0.38         0.68         0.36        0.17            0.70            0.11
+         0.8            0.53          0.34         0.69         0.30        0.13            0.67            0.09
+         1.0            0.76          0.23         0.65         0.30       -0.14            0.43            0.02
+   Note: the real-label row uses 50 CV rounds, each noisy row 10 rounds and ONE random noise draw.

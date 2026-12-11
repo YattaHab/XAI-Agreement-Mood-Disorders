@@ -1,0 +1,24 @@
+\begin{table}[t]
+\centering
+\small
+\caption{Within the real data: rank correlation between a fold's balanced accuracy and the consistency of its explanations (50 folds).}
+\label{tab:within}
+\begin{tabular}{lllc}
+\toprule
+Type & Consistency measure & Balanced accuracy of & Spearman $r$ \\
+\midrule
+Across models & SHAP: LR vs RF & Mean of LR and RF & -0.066 \\
+ & PI: LR vs RF & Mean of LR and RF & -0.006 \\
+\midrule
+Across methods & LR: SHAP vs PI & LR & +0.321 \\
+ & RF: SHAP vs PI & RF & +0.325 \\
+\midrule
+Stability & LR-SHAP & LR & +0.377 \\
+ & RF-SHAP & RF & +0.109 \\
+ & LR-PI & LR & +0.412 \\
+ & RF-PI & RF & +0.095 \\
+\bottomrule
+\end{tabular}
+\par\smallskip
+\begin{minipage}{0.95\linewidth}\footnotesize Fold balanced accuracy only ranges from 0.79 to 0.98, so this tests a narrow performance range; Table~\ref{tab:noise} widens it by adding label noise. Folds share patients, so the 50 values are not independent and no $p$-values are given.\end{minipage}
+\end{table}

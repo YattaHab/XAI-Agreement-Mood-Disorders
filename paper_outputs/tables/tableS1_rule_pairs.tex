@@ -1,0 +1,55 @@
+\begin{table}[t]
+\centering
+\scriptsize
+\caption{Per-pair agreement between SHAP effect direction and the expert rule.}
+\label{tab:rules-pairs}
+\begin{tabular}{lllccc}
+\toprule
+Class & Symptom & Rule: symptom & Raw prevalence & LR match & RF match \\
+ & & supports class if & difference & (\% folds) & (\% folds) \\
+\midrule
+Normal & Mood Swing & absent & -0.59 & 100 & 100 \\
+ & Suicidal thoughts & absent & -0.54 & 100 & 100 \\
+ & Anorexia & absent & -0.20 & 88 & 100 \\
+ & Authority Respect & present & +0.37 & 100 & 100 \\
+ & Try-Explanation & present & -0.01 & 96 & 78 \\
+ & Aggressive Response & absent & -0.16 & 100 & 100 \\
+ & Ignore \& Move-On & present & +0.16 & 100 & 100 \\
+ & Nervous Break-down & absent & -0.42 & 100 & 100 \\
+ & Admit Mistakes & present & +0.19 & \textbf{18} & 90 \\
+ & Overthinking & absent & -0.28 & 100 & 100 \\
+\midrule
+Bipolar Type-1 & Mood Swing & present & +0.55 & 100 & 100 \\
+ & Suicidal thoughts & present & -0.11 & \textbf{42} & \textbf{40} \\
+ & Anorexia & present & +0.20 & \textbf{38} & 100 \\
+ & Authority Respect & absent & -0.23 & 100 & 100 \\
+ & Try-Explanation & present & +0.08 & 50 & \textbf{48} \\
+ & Aggressive Response & present & +0.49 & 100 & 100 \\
+ & Ignore \& Move-On & absent & -0.31 & 100 & 100 \\
+ & Nervous Break-down & present & +0.07 & 98 & 94 \\
+ & Admit Mistakes & absent & -0.22 & 100 & 100 \\
+ & Overthinking & absent & -0.01 & 58 & \textbf{18} \\
+\midrule
+Bipolar Type-2 & Mood Swing & present & +0.71 & 100 & 100 \\
+ & Suicidal thoughts & present & +0.36 & 100 & 100 \\
+ & Anorexia & present & +0.09 & 58 & 80 \\
+ & Authority Respect & absent & +0.12 & \textbf{0} & \textbf{0} \\
+ & Try-Explanation & present & +0.01 & 68 & 72 \\
+ & Aggressive Response & present & -0.04 & 66 & \textbf{20} \\
+ & Ignore \& Move-On & present & +0.05 & \textbf{44} & 90 \\
+ & Nervous Break-down & present & +0.26 & 100 & 100 \\
+ & Admit Mistakes & absent & -0.01 & \textbf{0} & \textbf{0} \\
+ & Overthinking & present & +0.01 & 62 & \textbf{32} \\
+\midrule
+Depression & Mood Swing & absent & -0.64 & 100 & 100 \\
+ & Suicidal thoughts & present & +0.27 & 100 & 100 \\
+ & Anorexia & present & -0.08 & 98 & \textbf{36} \\
+ & Aggressive Response & absent & -0.26 & 88 & 100 \\
+ & Ignore \& Move-On & present & +0.09 & 64 & 66 \\
+ & Nervous Break-down & present & +0.09 & \textbf{36} & 96 \\
+ & Overthinking & present & +0.27 & 100 & 100 \\
+\bottomrule
+\end{tabular}
+\par\smallskip
+\begin{minipage}{0.95\linewidth}\footnotesize Raw prevalence difference: share of patients with the symptom in the class minus in the other classes (positive = more common in the class). Bold: the model contradicts the rule in most folds ($<50\%$). Three (class, symptom) pairs have no rule and are omitted.\end{minipage}
+\end{table}

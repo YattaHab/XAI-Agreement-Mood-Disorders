@@ -1,0 +1,31 @@
+\begin{table}[t]
+\centering
+\scriptsize
+\caption{Average importance rank of each symptom (1 = most important; mean over 50 folds).}
+\label{tab:ranks}
+\begin{tabular}{lcccc}
+\toprule
+Feature & LR-SHAP & RF-SHAP & LR-PI & RF-PI \\
+\midrule
+Mood Swing & 1.0 & 1.0 & 1.0 & 1.0 \\
+Sadness & 2.0 & 3.3 & 3.3 & 4.9 \\
+Optimism & 3.3 & 2.2 & 4.2 & 3.9 \\
+Euphoric & 4.2 & 5.9 & 6.3 & 6.6 \\
+Suicidal thoughts & 5.4 & 5.4 & 7.5 & 7.6 \\
+Sexual Activity & 6.0 & 3.5 & 6.5 & 3.8 \\
+Concentration & 7.9 & 11.8 & 9.0 & 12.2 \\
+Authority Respect & 9.0 & 8.0 & 9.6 & 12.1 \\
+Aggressive Response & 10.0 & 8.4 & 10.8 & 11.3 \\
+Nervous Break-down & 10.4 & 10.5 & 11.4 & 10.7 \\
+Admit Mistakes & 11.5 & 14.9 & 10.7 & 10.7 \\
+Overthinking & 11.6 & 11.5 & 12.2 & 10.7 \\
+Sleep disorder & 11.8 & 12.9 & 11.5 & 11.5 \\
+Ignore \& Move-On & 13.2 & 13.1 & 10.7 & 11.8 \\
+Exhausted & 14.0 & 8.6 & 12.4 & 11.2 \\
+Anorexia & 15.8 & 14.9 & 12.9 & 11.4 \\
+Try-Explanation & 16.0 & 16.9 & 13.0 & 11.5 \\
+\bottomrule
+\end{tabular}
+\par\smallskip
+\begin{minipage}{0.95\linewidth}\footnotesize Sorted by LR-SHAP rank. PI = permutation importance.\end{minipage}
+\end{table}

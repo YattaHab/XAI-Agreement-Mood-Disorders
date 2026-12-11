@@ -1,0 +1,9 @@
+consistency_measure,performance_measure,spearman_r,n_rounds
+LRvsRF_SHAP,mean_balacc,-0.066,50
+LRvsRF_Perm,mean_balacc,-0.006,50
+SHAPvsPerm_LR,LR_balacc,0.321,50
+SHAPvsPerm_RF,RF_balacc,0.325,50
+stability_LR_SHAP,LR_balacc,0.377,50
+stability_RF_SHAP,RF_balacc,0.109,50
+stability_LR_Perm,LR_balacc,0.412,50
+stability_RF_Perm,RF_balacc,0.095,50

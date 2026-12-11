@@ -1,0 +1,4 @@
+measure,real_mean,real_lo,real_hi,shuffled_mean,shuffled_lo,shuffled_hi
+"SHAP direction matches rule, LR",0.776,0.676,0.838,0.493,0.371,0.582
+"SHAP direction matches rule, RF",0.8,0.736,0.892,0.52,0.398,0.664
+LR and RF SHAP directions agree,0.838,0.709,0.946,0.859,0.757,0.934

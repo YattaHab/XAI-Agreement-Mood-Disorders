@@ -1,0 +1,9 @@
+Type,Consistency measure,Balanced accuracy of,Spearman r,Folds
+Across models,SHAP: LR vs RF,Mean of LR and RF,-0.066,50
+Across models,PI: LR vs RF,Mean of LR and RF,-0.006,50
+Across methods,LR: SHAP vs PI,LR,0.321,50
+Across methods,RF: SHAP vs PI,RF,0.325,50
+Stability,LR-SHAP,LR,0.377,50
+Stability,RF-SHAP,RF,0.109,50
+Stability,LR-PI,LR,0.412,50
+Stability,RF-PI,RF,0.095,50
